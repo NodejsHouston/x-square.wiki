@@ -17,16 +17,17 @@ You would use bell for the oauth to login to facebook or google,
 and then you would use hapi-cookie-auth to set the session. 
 
 Here is an article from one of the hapi devs on this with Github. 
-    [[OAuth Integration Using Hapi/http://www.sitepoint.com/oauth-integration-using-hapi/]]  
+    OAuth Integration Using Hapi
+       http://www.sitepoint.com/oauth-integration-using-hapi/
 
 This article explains how to set up OAuth authentication using Hapi, a Node.js server framework.
 Jan 28th at 6:00 AM
 
 Saul Maddox [9:11 AM]
-When I switched from passport auth to hapi auth it just seemed so much clearer what was happening.
+"When I switched from passport auth to hapi auth it just seemed so much clearer what was happening.
 
 BUT there are 100x more examples with passport to handle auth.
 
 I say spend a day looking into how hapi handles oath and then spend a day with passport and how it handles oath. From there you will get a feel for what you guy want.
 
-Like Alan says, list out the pros and cons of each. From there I think you will start getting a feel for what you will want as a team.
+Like Alan says, list out the pros and cons of each. From there I think you will start getting a feel for what you will want as a team."

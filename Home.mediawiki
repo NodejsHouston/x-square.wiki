@@ -1,11 +1,12 @@
 Welcome to the x-square wiki!
 
+<pre>
 CodeNode X-Square  in NodeJSHouston   August 2015
 
 Table of Contents  
    Project Description
      Imagined Setting/Context  
-        A OpenSource Diver-Focused, Non-Profit-Supported   
+        [[A OpenSource Diver-Focused|Option-A]] 
         B Service Industry Commercial Profitable Project   
 
    WorkFlow - in Trello  
@@ -21,5 +22,5 @@ Table of Contents
      JS Framework, UI/client
         Ember  (vs 
 
-
+</pre>
 

@@ -5,8 +5,8 @@ CodeNode X-Square  in NodeJSHouston   August 2015
 Table of Contents  
    Project Description
      Imagined Setting/Context  
-        A OpenSource Diver-Focused, Non-Profit-Supported 
-        B Service Industry Commercial Profitable Project
+        A OpenSource Diver-Focused, Non-Profit-Supported   
+        B Service Industry Commercial Profitable Project   
 
    WorkFlow - in Trello  
    Communications - in Slack

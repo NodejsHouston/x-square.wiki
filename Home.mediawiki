@@ -4,7 +4,7 @@ Welcome to the x-square wiki!
 CodeNode X-Square  in NodeJSHouston   August 2015
 
 Table of Contents  
-   Project Description
+   Project Description - [30,000 ft View\30K-View]
      Imagined Setting/Context  
         [[A OpenSource Diver-Focused|Option A Diver Focused NonProfit]] 
         B Service Industry Commercial Profitable Project   
